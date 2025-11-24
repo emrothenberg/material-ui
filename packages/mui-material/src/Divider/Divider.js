@@ -70,7 +70,7 @@ const DividerRoot = styled('div', {
         style: {
           position: 'absolute',
           bottom: 0,
-          left: 0,
+          insetInlineStart: 0,
           width: '100%',
         },
       },
@@ -87,7 +87,7 @@ const DividerRoot = styled('div', {
           variant: 'inset',
         },
         style: {
-          marginLeft: 72,
+          marginInlineStart: 72,
         },
       },
       {
@@ -96,8 +96,7 @@ const DividerRoot = styled('div', {
           orientation: 'horizontal',
         },
         style: {
-          marginLeft: theme.spacing(2),
-          marginRight: theme.spacing(2),
+          marginInline: theme.spacing(2),
         },
       },
       {
@@ -136,7 +135,7 @@ const DividerRoot = styled('div', {
           textAlign: 'center',
           border: 0,
           borderTopStyle: 'solid',
-          borderLeftStyle: 'solid',
+          borderInlineStartStyle: 'solid',
           '&::before, &::after': {
             content: '""',
             alignSelf: 'center',
@@ -159,8 +158,8 @@ const DividerRoot = styled('div', {
           flexDirection: 'column',
           '&::before, &::after': {
             height: '100%',
-            borderLeft: `thin solid ${(theme.vars || theme).palette.divider}`,
-            borderLeftStyle: 'inherit',
+            borderInlineStart: `thin solid ${(theme.vars || theme).palette.divider}`,
+            borderInlineStartStyle: 'inherit',
           },
         },
       },
@@ -203,8 +202,7 @@ const DividerWrapper = styled('span', {
 })(
   memoTheme(({ theme }) => ({
     display: 'inline-block',
-    paddingLeft: `calc(${theme.spacing(1)} * 1.2)`,
-    paddingRight: `calc(${theme.spacing(1)} * 1.2)`,
+    paddingInline: `calc(${theme.spacing(1)} * 1.2)`,
     whiteSpace: 'nowrap',
     variants: [
       {

@@ -115,7 +115,7 @@ const BadgeBadge = styled('span', {
           ownerState.overlap === 'rectangular',
         style: {
           top: 0,
-          right: 0,
+          insetInlineEnd: 0,
           transform: 'scale(1) translate(50%, -50%)',
           transformOrigin: '100% 0%',
           [`&.${badgeClasses.invisible}`]: {
@@ -130,7 +130,7 @@ const BadgeBadge = styled('span', {
           ownerState.overlap === 'rectangular',
         style: {
           bottom: 0,
-          right: 0,
+          insetInlineEnd: 0,
           transform: 'scale(1) translate(50%, 50%)',
           transformOrigin: '100% 100%',
           [`&.${badgeClasses.invisible}`]: {
@@ -145,7 +145,7 @@ const BadgeBadge = styled('span', {
           ownerState.overlap === 'rectangular',
         style: {
           top: 0,
-          left: 0,
+          insetInlineStart: 0,
           transform: 'scale(1) translate(-50%, -50%)',
           transformOrigin: '0% 0%',
           [`&.${badgeClasses.invisible}`]: {
@@ -160,7 +160,7 @@ const BadgeBadge = styled('span', {
           ownerState.overlap === 'rectangular',
         style: {
           bottom: 0,
-          left: 0,
+          insetInlineStart: 0,
           transform: 'scale(1) translate(-50%, 50%)',
           transformOrigin: '0% 100%',
           [`&.${badgeClasses.invisible}`]: {
@@ -175,7 +175,7 @@ const BadgeBadge = styled('span', {
           ownerState.overlap === 'circular',
         style: {
           top: '14%',
-          right: '14%',
+          insetInlineEnd: '14%',
           transform: 'scale(1) translate(50%, -50%)',
           transformOrigin: '100% 0%',
           [`&.${badgeClasses.invisible}`]: {
@@ -190,7 +190,7 @@ const BadgeBadge = styled('span', {
           ownerState.overlap === 'circular',
         style: {
           bottom: '14%',
-          right: '14%',
+          insetInlineEnd: '14%',
           transform: 'scale(1) translate(50%, 50%)',
           transformOrigin: '100% 100%',
           [`&.${badgeClasses.invisible}`]: {
@@ -205,7 +205,7 @@ const BadgeBadge = styled('span', {
           ownerState.overlap === 'circular',
         style: {
           top: '14%',
-          left: '14%',
+          insetInlineStart: '14%',
           transform: 'scale(1) translate(-50%, -50%)',
           transformOrigin: '0% 0%',
           [`&.${badgeClasses.invisible}`]: {
@@ -220,7 +220,7 @@ const BadgeBadge = styled('span', {
           ownerState.overlap === 'circular',
         style: {
           bottom: '14%',
-          left: '14%',
+          insetInlineStart: '14%',
           transform: 'scale(1) translate(-50%, 50%)',
           transformOrigin: '0% 100%',
           [`&.${badgeClasses.invisible}`]: {

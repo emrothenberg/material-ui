@@ -8,7 +8,7 @@ const NotchedOutlineRoot = styled('fieldset', {
   name: 'MuiNotchedOutlined',
   shouldForwardProp: rootShouldForwardProp,
 })({
-  textAlign: 'left',
+  textAlign: 'start',
   position: 'absolute',
   bottom: 0,
   right: 0,
@@ -59,8 +59,7 @@ const NotchedOutlineLegend = styled('legend', {
           }),
           whiteSpace: 'nowrap',
           '& > span': {
-            paddingLeft: 5,
-            paddingRight: 5,
+            paddingInline: 5,
             display: 'inline-block',
             opacity: 0,
             visibility: 'visible',

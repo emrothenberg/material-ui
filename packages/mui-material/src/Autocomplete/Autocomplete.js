@@ -101,10 +101,10 @@ const AutocompleteRoot = styled('div', {
   },
   [`& .${autocompleteClasses.inputRoot}`]: {
     [`.${autocompleteClasses.hasPopupIcon}&, .${autocompleteClasses.hasClearIcon}&`]: {
-      paddingRight: 26 + 4,
+      paddingInlineEnd: 26 + 4,
     },
     [`.${autocompleteClasses.hasPopupIcon}.${autocompleteClasses.hasClearIcon}&`]: {
-      paddingRight: 52 + 4,
+      paddingInlineEnd: 52 + 4,
     },
     [`& .${autocompleteClasses.input}`]: {
       width: 0,
@@ -114,27 +114,33 @@ const AutocompleteRoot = styled('div', {
   [`& .${inputClasses.root}`]: {
     paddingBottom: 1,
     '& .MuiInput-input': {
-      padding: '4px 4px 4px 0px',
+      padding: '4px',
+      paddingInlineStart: 0,
     },
   },
   [`& .${inputClasses.root}.${inputBaseClasses.sizeSmall}`]: {
     [`& .${inputClasses.input}`]: {
-      padding: '2px 4px 3px 0',
+      paddingTop: '2px',
+      paddingBottom: '3px',
+      paddingInlineStart: 0,
+      paddingInlineEnd: '4px',
     },
   },
   [`& .${outlinedInputClasses.root}`]: {
     padding: 9,
     [`.${autocompleteClasses.hasPopupIcon}&, .${autocompleteClasses.hasClearIcon}&`]: {
-      paddingRight: 26 + 4 + 9,
+      paddingInlineEnd: 26 + 4 + 9,
     },
     [`.${autocompleteClasses.hasPopupIcon}.${autocompleteClasses.hasClearIcon}&`]: {
-      paddingRight: 52 + 4 + 9,
+      paddingInlineEnd: 52 + 4 + 9,
     },
     [`& .${autocompleteClasses.input}`]: {
-      padding: '7.5px 4px 7.5px 5px',
+      paddingBlock: '7.5px',
+      paddingInlineStart: '5px',
+      paddingInlineEnd: '4px',
     },
     [`& .${autocompleteClasses.endAdornment}`]: {
-      right: 9,
+      insetInlineEnd: 9,
     },
   },
   [`& .${outlinedInputClasses.root}.${inputBaseClasses.sizeSmall}`]: {
@@ -142,25 +148,27 @@ const AutocompleteRoot = styled('div', {
     // one of the popup or clear icon as the specificity is equal so the latter one wins
     paddingTop: 6,
     paddingBottom: 6,
-    paddingLeft: 6,
+    paddingInlineStart: 6,
     [`& .${autocompleteClasses.input}`]: {
-      padding: '2.5px 4px 2.5px 8px',
+      paddingBlock: '2.5px',
+      paddingInlineStart: '8px',
+      paddingInlineEnd: '4px',
     },
   },
   [`& .${filledInputClasses.root}`]: {
     paddingTop: 19,
-    paddingLeft: 8,
+    paddingInlineStart: 8,
     [`.${autocompleteClasses.hasPopupIcon}&, .${autocompleteClasses.hasClearIcon}&`]: {
-      paddingRight: 26 + 4 + 9,
+      paddingInlineEnd: 26 + 4 + 9,
     },
     [`.${autocompleteClasses.hasPopupIcon}.${autocompleteClasses.hasClearIcon}&`]: {
-      paddingRight: 52 + 4 + 9,
+      paddingInlineEnd: 52 + 4 + 9,
     },
     [`& .${filledInputClasses.input}`]: {
       padding: '7px 4px',
     },
     [`& .${autocompleteClasses.endAdornment}`]: {
-      right: 9,
+      insetInlineEnd: 9,
     },
   },
   [`& .${filledInputClasses.root}.${inputBaseClasses.sizeSmall}`]: {
@@ -230,7 +238,7 @@ const AutocompleteEndAdornment = styled('div', {
 })({
   // We use a position absolute to support wrapping tags.
   position: 'absolute',
-  right: 0,
+  insetInlineEnd: 0,
   top: '50%',
   transform: 'translate(0, -50%)',
 });
@@ -239,7 +247,7 @@ const AutocompleteClearIndicator = styled(IconButton, {
   name: 'MuiAutocomplete',
   slot: 'ClearIndicator',
 })({
-  marginRight: -2,
+  marginInlineEnd: -2,
   padding: 4,
   visibility: 'hidden',
 });
@@ -254,7 +262,7 @@ const AutocompletePopupIndicator = styled(IconButton, {
   },
 })({
   padding: 2,
-  marginRight: -2,
+  marginInlineEnd: -2,
   variants: [
     {
       props: { popupOpen: true },
@@ -344,8 +352,7 @@ const AutocompleteListbox = styled('ul', {
       outline: '0',
       WebkitTapHighlightColor: 'transparent',
       paddingBottom: 6,
-      paddingLeft: 16,
-      paddingRight: 16,
+      paddingInline: 16,
       [theme.breakpoints.up('sm')]: {
         minHeight: 'auto',
       },
@@ -405,7 +412,7 @@ const AutocompleteGroupUl = styled('ul', {
 })({
   padding: 0,
   [`& .${autocompleteClasses.option}`]: {
-    paddingLeft: 24,
+    paddingInlineStart: 24,
   },
 });
 

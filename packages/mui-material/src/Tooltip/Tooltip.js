@@ -109,8 +109,8 @@ const TooltipPopper = styled(Popper, {
         props: ({ ownerState }) => ownerState.arrow && !ownerState.isRtl,
         style: {
           [`&[data-popper-placement*="right"] .${tooltipClasses.arrow}`]: {
-            left: 0,
-            marginLeft: '-0.71em',
+            insetInlineStart: 0,
+            marginInlineStart: '-0.71em',
           },
         },
       },
@@ -127,8 +127,8 @@ const TooltipPopper = styled(Popper, {
         props: ({ ownerState }) => ownerState.arrow && !ownerState.isRtl,
         style: {
           [`&[data-popper-placement*="left"] .${tooltipClasses.arrow}`]: {
-            right: 0,
-            marginRight: '-0.71em',
+            insetInlineEnd: 0,
+            marginInlineEnd: '-0.71em',
           },
         },
       },
@@ -136,8 +136,8 @@ const TooltipPopper = styled(Popper, {
         props: ({ ownerState }) => ownerState.arrow && !!ownerState.isRtl,
         style: {
           [`&[data-popper-placement*="left"] .${tooltipClasses.arrow}`]: {
-            left: 0,
-            marginLeft: '-0.71em',
+            insetInlineStart: 0,
+            marginInlineStart: '-0.71em',
           },
         },
       },
@@ -173,10 +173,10 @@ const TooltipTooltip = styled('div', {
     wordWrap: 'break-word',
     fontWeight: theme.typography.fontWeightMedium,
     [`.${tooltipClasses.popper}[data-popper-placement*="left"] &`]: {
-      transformOrigin: 'right center',
+      transformOrigin: `${theme.direction === 'rtl' ? 'left' : 'right'} center`,
     },
     [`.${tooltipClasses.popper}[data-popper-placement*="right"] &`]: {
-      transformOrigin: 'left center',
+      transformOrigin: `${theme.direction === 'rtl' ? 'right' : 'left'} center`,
     },
     [`.${tooltipClasses.popper}[data-popper-placement*="top"] &`]: {
       transformOrigin: 'center bottom',
@@ -207,10 +207,10 @@ const TooltipTooltip = styled('div', {
         props: ({ ownerState }) => !ownerState.isRtl,
         style: {
           [`.${tooltipClasses.popper}[data-popper-placement*="left"] &`]: {
-            marginRight: '14px',
+            marginInlineEnd: '14px',
           },
           [`.${tooltipClasses.popper}[data-popper-placement*="right"] &`]: {
-            marginLeft: '14px',
+            marginInlineStart: '14px',
           },
         },
       },
@@ -218,10 +218,10 @@ const TooltipTooltip = styled('div', {
         props: ({ ownerState }) => !ownerState.isRtl && ownerState.touch,
         style: {
           [`.${tooltipClasses.popper}[data-popper-placement*="left"] &`]: {
-            marginRight: '24px',
+            marginInlineEnd: '24px',
           },
           [`.${tooltipClasses.popper}[data-popper-placement*="right"] &`]: {
-            marginLeft: '24px',
+            marginInlineStart: '24px',
           },
         },
       },
@@ -229,10 +229,10 @@ const TooltipTooltip = styled('div', {
         props: ({ ownerState }) => !!ownerState.isRtl,
         style: {
           [`.${tooltipClasses.popper}[data-popper-placement*="left"] &`]: {
-            marginLeft: '14px',
+            marginInlineStart: '14px',
           },
           [`.${tooltipClasses.popper}[data-popper-placement*="right"] &`]: {
-            marginRight: '14px',
+            marginInlineEnd: '14px',
           },
         },
       },
@@ -240,10 +240,10 @@ const TooltipTooltip = styled('div', {
         props: ({ ownerState }) => !!ownerState.isRtl && ownerState.touch,
         style: {
           [`.${tooltipClasses.popper}[data-popper-placement*="left"] &`]: {
-            marginLeft: '24px',
+            marginInlineStart: '24px',
           },
           [`.${tooltipClasses.popper}[data-popper-placement*="right"] &`]: {
-            marginRight: '24px',
+            marginInlineEnd: '24px',
           },
         },
       },

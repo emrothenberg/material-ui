@@ -113,13 +113,13 @@ const ImageListItemBarTitleWrap = styled('div', {
         {
           props: ({ ownerState }) => ownerState.actionIcon && ownerState.actionPosition === 'left',
           style: {
-            paddingLeft: 0,
+            paddingInlineStart: 0,
           },
         },
         {
           props: ({ ownerState }) => ownerState.actionIcon && ownerState.actionPosition === 'right',
           style: {
-            paddingRight: 0,
+            paddingInlineEnd: 0,
           },
         },
       ],

@@ -46,8 +46,7 @@ const SnackbarRoot = styled('div', {
     zIndex: (theme.vars || theme).zIndex.snackbar,
     position: 'fixed',
     display: 'flex',
-    left: 8,
-    right: 8,
+    insetInline: 8,
     justifyContent: 'center',
     alignItems: 'center',
     variants: [
@@ -64,8 +63,8 @@ const SnackbarRoot = styled('div', {
         style: {
           justifyContent: 'flex-start',
           [theme.breakpoints.up('sm')]: {
-            left: 24,
-            right: 'auto',
+            insetInlineStart: 24,
+            insetInlineEnd: 'auto',
           },
         },
       },
@@ -74,8 +73,8 @@ const SnackbarRoot = styled('div', {
         style: {
           justifyContent: 'flex-end',
           [theme.breakpoints.up('sm')]: {
-            right: 24,
-            left: 'auto',
+            insetInlineEnd: 24,
+            insetInlineStart: 'auto',
           },
         },
       },
@@ -83,8 +82,8 @@ const SnackbarRoot = styled('div', {
         props: ({ ownerState }) => ownerState.anchorOrigin.horizontal === 'center',
         style: {
           [theme.breakpoints.up('sm')]: {
-            left: '50%',
-            right: 'auto',
+            insetInlineStart: '50%',
+            insetInlineEnd: 'auto',
             transform: 'translateX(-50%)',
           },
         },

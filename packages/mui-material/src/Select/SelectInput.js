@@ -60,7 +60,7 @@ const SelectNativeInput = styled('input', {
   slot: 'NativeInput',
 })({
   bottom: 0,
-  left: 0,
+  insetInlineStart: 0,
   position: 'absolute',
   opacity: 0,
   pointerEvents: 'none',

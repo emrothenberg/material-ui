@@ -63,7 +63,7 @@ const ListItemButtonRoot = styled(ButtonBase, {
     textDecoration: 'none',
     minWidth: 0,
     boxSizing: 'border-box',
-    textAlign: 'left',
+    textAlign: 'start',
     paddingTop: 8,
     paddingBottom: 8,
     transition: theme.transitions.create('background-color', {
@@ -127,8 +127,7 @@ const ListItemButtonRoot = styled(ButtonBase, {
       {
         props: ({ ownerState }) => !ownerState.disableGutters,
         style: {
-          paddingLeft: 16,
-          paddingRight: 16,
+          paddingInline: 16,
         },
       },
       {

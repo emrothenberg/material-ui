@@ -102,25 +102,25 @@ const ToggleButtonGroupRoot = styled('div', {
           [`& .${toggleButtonGroupClasses.grouped}`]: {
             [`&.${toggleButtonGroupClasses.selected} + .${toggleButtonGroupClasses.grouped}.${toggleButtonGroupClasses.selected}`]:
               {
-                borderLeft: 0,
-                marginLeft: 0,
+                borderInlineStart: 0,
+                marginInlineStart: 0,
               },
           },
           [`& .${toggleButtonGroupClasses.firstButton},& .${toggleButtonGroupClasses.middleButton}`]:
             {
-              borderTopRightRadius: 0,
-              borderBottomRightRadius: 0,
+              borderStartEndRadius: 0,
+              borderEndEndRadius: 0,
             },
           [`& .${toggleButtonGroupClasses.lastButton},& .${toggleButtonGroupClasses.middleButton}`]:
             {
-              marginLeft: -1,
-              borderLeft: '1px solid transparent',
-              borderTopLeftRadius: 0,
-              borderBottomLeftRadius: 0,
+              marginInlineStart: -1,
+              borderInlineStart: '1px solid transparent',
+              borderStartStartRadius: 0,
+              borderEndStartRadius: 0,
             },
           [`& .${toggleButtonGroupClasses.lastButton}.${toggleButtonClasses.disabled},& .${toggleButtonGroupClasses.middleButton}.${toggleButtonClasses.disabled}`]:
             {
-              borderLeft: '1px solid transparent',
+              borderInlineStart: '1px solid transparent',
             },
         },
       },

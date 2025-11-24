@@ -121,12 +121,12 @@ const ButtonGroupRoot = styled('div', {
         props: { orientation: 'horizontal' },
         style: {
           [`& .${buttonGroupClasses.firstButton},& .${buttonGroupClasses.middleButton}`]: {
-            borderTopRightRadius: 0,
-            borderBottomRightRadius: 0,
+            borderStartEndRadius: 0,
+            borderEndEndRadius: 0,
           },
           [`& .${buttonGroupClasses.lastButton},& .${buttonGroupClasses.middleButton}`]: {
-            borderTopLeftRadius: 0,
-            borderBottomLeftRadius: 0,
+            borderStartStartRadius: 0,
+            borderEndStartRadius: 0,
           },
         },
       },
@@ -134,7 +134,7 @@ const ButtonGroupRoot = styled('div', {
         props: { variant: 'text', orientation: 'horizontal' },
         style: {
           [`& .${buttonGroupClasses.firstButton},& .${buttonGroupClasses.middleButton}`]: {
-            borderRight: theme.vars
+            borderInlineEnd: theme.vars
               ? `1px solid ${theme.alpha(theme.vars.palette.common.onBackground, 0.23)}`
               : `1px solid ${
                   theme.palette.mode === 'light'
@@ -142,7 +142,7 @@ const ButtonGroupRoot = styled('div', {
                     : 'rgba(255, 255, 255, 0.23)'
                 }`,
             [`&.${buttonGroupClasses.disabled}`]: {
-              borderRight: `1px solid ${(theme.vars || theme).palette.action.disabled}`,
+              borderInlineEnd: `1px solid ${(theme.vars || theme).palette.action.disabled}`,
             },
           },
         },
@@ -180,13 +180,13 @@ const ButtonGroupRoot = styled('div', {
         props: { variant: 'outlined', orientation: 'horizontal' },
         style: {
           [`& .${buttonGroupClasses.firstButton},& .${buttonGroupClasses.middleButton}`]: {
-            borderRightColor: 'transparent',
+            borderInlineEndColor: 'transparent',
             '&:hover': {
-              borderRightColor: 'currentColor',
+              borderInlineEndColor: 'currentColor',
             },
           },
           [`& .${buttonGroupClasses.lastButton},& .${buttonGroupClasses.middleButton}`]: {
-            marginLeft: -1,
+            marginInlineStart: -1,
           },
         },
       },
@@ -208,9 +208,9 @@ const ButtonGroupRoot = styled('div', {
         props: { variant: 'contained', orientation: 'horizontal' },
         style: {
           [`& .${buttonGroupClasses.firstButton},& .${buttonGroupClasses.middleButton}`]: {
-            borderRight: `1px solid ${(theme.vars || theme).palette.grey[400]}`,
+            borderInlineEnd: `1px solid ${(theme.vars || theme).palette.grey[400]}`,
             [`&.${buttonGroupClasses.disabled}`]: {
-              borderRight: `1px solid ${(theme.vars || theme).palette.action.disabled}`,
+              borderInlineEnd: `1px solid ${(theme.vars || theme).palette.action.disabled}`,
             },
           },
         },

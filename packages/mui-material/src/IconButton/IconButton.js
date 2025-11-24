@@ -78,25 +78,25 @@ const IconButtonRoot = styled(ButtonBase, {
       {
         props: { edge: 'start' },
         style: {
-          marginLeft: -12,
+          marginInlineStart: -12,
         },
       },
       {
         props: { edge: 'start', size: 'small' },
         style: {
-          marginLeft: -3,
+          marginInlineStart: -3,
         },
       },
       {
         props: { edge: 'end' },
         style: {
-          marginRight: -12,
+          marginInlineEnd: -12,
         },
       },
       {
         props: { edge: 'end', size: 'small' },
         style: {
-          marginRight: -3,
+          marginInlineEnd: -3,
         },
       },
     ],
@@ -161,7 +161,7 @@ const IconButtonLoadingIndicator = styled('span', {
   position: 'absolute',
   visibility: 'visible',
   top: '50%',
-  left: '50%',
+  insetInlineStart: '50%',
   transform: 'translate(-50%, -50%)',
   color: (theme.vars || theme).palette.action.disabled,
   variants: [{ props: { loading: true }, style: { display: 'flex' } }],

@@ -121,7 +121,7 @@ const AlertIcon = styled('div', {
   name: 'MuiAlert',
   slot: 'Icon',
 })({
-  marginRight: 12,
+  marginInlineEnd: 12,
   padding: '7px 0',
   display: 'flex',
   fontSize: 22,
@@ -144,8 +144,8 @@ const AlertAction = styled('div', {
   display: 'flex',
   alignItems: 'flex-start',
   padding: '4px 0 0 16px',
-  marginLeft: 'auto',
-  marginRight: -8,
+  marginInlineStart: 'auto',
+  marginInlineEnd: -8,
 });
 
 const defaultIconMapping = {

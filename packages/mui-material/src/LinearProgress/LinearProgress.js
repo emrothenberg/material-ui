@@ -14,18 +14,18 @@ import { getLinearProgressUtilityClass } from './linearProgressClasses';
 const TRANSITION_DURATION = 4; // seconds
 const indeterminate1Keyframe = keyframes`
   0% {
-    left: -35%;
-    right: 100%;
+    insetInlineStart: -35%;
+    insetInlineEnd: 100%;
   }
 
   60% {
-    left: 100%;
-    right: -90%;
+    insetInlineStart: 100%;
+    insetInlineEnd: -90%;
   }
 
   100% {
-    left: 100%;
-    right: -90%;
+    insetInlineStart: 100%;
+    insetInlineEnd: -90%;
   }
 `;
 
@@ -41,18 +41,18 @@ const indeterminate1Animation =
 
 const indeterminate2Keyframe = keyframes`
   0% {
-    left: -200%;
-    right: 100%;
+    insetInlineStart: -200%;
+    insetInlineEnd: 100%;
   }
 
   60% {
-    left: 107%;
-    right: -8%;
+    insetInlineStart: 107%;
+    insetInlineEnd: -8%;
   }
 
   100% {
-    left: 107%;
-    right: -8%;
+    insetInlineStart: 107%;
+    insetInlineEnd: -8%;
   }
 `;
 const indeterminate2Animation =
@@ -248,7 +248,7 @@ const LinearProgressBar1 = styled('span', {
     bottom: 0,
     top: 0,
     transition: 'transform 0.2s linear',
-    transformOrigin: 'left',
+    transformOrigin: theme.direction === 'rtl' ? 'right' : 'left',
     variants: [
       {
         props: {

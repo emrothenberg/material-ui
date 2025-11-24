@@ -70,7 +70,7 @@ export const ListItemRoot = styled('div', {
     textDecoration: 'none',
     width: '100%',
     boxSizing: 'border-box',
-    textAlign: 'left',
+    textAlign: 'start',
     variants: [
       {
         props: ({ ownerState }) => !ownerState.disablePadding,
@@ -89,8 +89,7 @@ export const ListItemRoot = styled('div', {
       {
         props: ({ ownerState }) => !ownerState.disablePadding && !ownerState.disableGutters,
         style: {
-          paddingLeft: 16,
-          paddingRight: 16,
+          paddingInline: 16,
         },
       },
       {
@@ -98,14 +97,14 @@ export const ListItemRoot = styled('div', {
         style: {
           // Add some space to avoid collision as `ListItemSecondaryAction`
           // is absolutely positioned.
-          paddingRight: 48,
+          paddingInlineEnd: 48,
         },
       },
       {
         props: ({ ownerState }) => !!ownerState.secondaryAction,
         style: {
           [`& > .${listItemButtonClasses.root}`]: {
-            paddingRight: 48,
+            paddingInlineEnd: 48,
           },
         },
       },
@@ -145,7 +144,7 @@ export const ListItemRoot = styled('div', {
         style: {
           // Add some space to avoid collision as `ListItemSecondaryAction`
           // is absolutely positioned.
-          paddingRight: 48,
+          paddingInlineEnd: 48,
         },
       },
     ],

@@ -66,7 +66,7 @@ const StepLabelRoot = styled('span', {
     {
       props: { orientation: 'vertical' },
       style: {
-        textAlign: 'left',
+        textAlign: 'start',
         padding: '8px 0',
       },
     },
@@ -106,9 +106,9 @@ const StepLabelIconContainer = styled('span', {
 })({
   flexShrink: 0,
   display: 'flex',
-  paddingRight: 8,
+  paddingInlineEnd: 8,
   [`&.${stepLabelClasses.alternativeLabel}`]: {
-    paddingRight: 0,
+    paddingInlineEnd: 0,
   },
 });
 

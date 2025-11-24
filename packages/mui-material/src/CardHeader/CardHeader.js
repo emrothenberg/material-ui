@@ -45,7 +45,7 @@ const CardHeaderAvatar = styled('div', {
 })({
   display: 'flex',
   flex: '0 0 auto',
-  marginRight: 16,
+  marginInlineEnd: 16,
 });
 
 const CardHeaderAction = styled('div', {
@@ -54,9 +54,8 @@ const CardHeaderAction = styled('div', {
 })({
   flex: '0 0 auto',
   alignSelf: 'flex-start',
-  marginTop: -4,
-  marginRight: -8,
-  marginBottom: -4,
+  marginBlock: -4,
+  marginInlineEnd: -8,
 });
 
 const CardHeaderContent = styled('div', {

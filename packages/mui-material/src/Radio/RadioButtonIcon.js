@@ -25,7 +25,7 @@ const RadioButtonIconDot = styled(RadioButtonCheckedIcon, {
   name: 'MuiRadioButtonIcon',
 })(
   memoTheme(({ theme }) => ({
-    left: 0,
+    insetInlineStart: 0,
     position: 'absolute',
     transform: 'scale(0)',
     transition: theme.transitions.create('transform', {

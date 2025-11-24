@@ -215,7 +215,7 @@
   z-index: auto;
   position: absolute;
   top: 0;
-  right: 0;
+  inset-inline-end: 0;
   min-width: 18px;
   min-height: 18px;
   padding: 0 4px;
@@ -574,7 +574,7 @@
 .GallerySelect {
   width: 300px;
   font: var(--text-body);
-  text-align: left;
+  text-align: start;
   color: var(--font-color-soft);
   box-sizing: border-box;
   padding: 6px 12px;
@@ -609,7 +609,7 @@
   position: absolute;
   height: 100%;
   top: 0;
-  right: 8px;
+  inset-inline-end: 8px;
 }
 
 .GallerySelect-listbox {
@@ -722,7 +722,7 @@
   position: absolute;
   width: 18px;
   height: 18px;
-  margin-left: -6px;
+  margin-inline-start: -6px;
   margin-top: -6px;
   box-sizing: border-box;
   border-radius: var(--border-radius-full);
@@ -770,7 +770,7 @@
   z-index: 5500;
   display: flex;
   bottom: 16px;
-  right: 16px;
+  inset-inline-end: 16px;
   max-width: 560px;
   min-width: 300px;
 }
@@ -798,7 +798,7 @@
   margin: 0;
   font: var(--text-h5);
   color: var(--font-color-hard);
-  margin-right: 0.5rem;
+  margin-inline-end: 0.5rem;
 }
 
 .GallerySnackbar-content .snackbar-description {
@@ -857,7 +857,7 @@
   width: 16px;
   height: 16px;
   top: 4px;
-  left: 4px;
+  inset-inline-start: 4px;
   border-radius: var(--border-radius-full);
   border: var(--border-soft);
   background-color: #fff;
@@ -876,7 +876,7 @@
 }
 
 .GallerySwitch.base--checked .GallerySwitch-thumb {
-  left: 18px;
+  inset-inline-start: 18px;
   border: var(--border-active-switch);
 }
 
@@ -895,7 +895,7 @@
   width: 100%;
   height: 100%;
   top: 0;
-  left: 0;
+  inset-inline-start: 0;
   opacity: 0;
   z-index: 1;
   margin: 0;
@@ -965,6 +965,10 @@
     100%;
 }
 
+[dir="rtl"] {
+  background-position: left 8px center;
+}
+
 .GalleryTablePagination .base-TablePagination-select:hover {
   background-color: var(--bg-soft);
   border: var(--border-soft);
@@ -979,7 +983,7 @@
 .GalleryTablePagination .base-TablePagination-displayedRows {
   margin: 0;
   min-width: 75px;
-  text-align: right;
+  text-align: end;
 }
 
 .GalleryTablePagination .base-TablePagination-actions {

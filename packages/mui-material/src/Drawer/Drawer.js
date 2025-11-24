@@ -100,7 +100,7 @@ const DrawerPaper = styled(Paper, {
           anchor: 'left',
         },
         style: {
-          left: 0,
+          insetInlineStart: 0,
         },
       },
       {
@@ -109,8 +109,7 @@ const DrawerPaper = styled(Paper, {
         },
         style: {
           top: 0,
-          left: 0,
-          right: 0,
+          insetInline: 0,
           height: 'auto',
           maxHeight: '100%',
         },
@@ -120,7 +119,7 @@ const DrawerPaper = styled(Paper, {
           anchor: 'right',
         },
         style: {
-          right: 0,
+          insetInlineEnd: 0,
         },
       },
       {
@@ -129,9 +128,8 @@ const DrawerPaper = styled(Paper, {
         },
         style: {
           top: 'auto',
-          left: 0,
+          insetInline: 0,
           bottom: 0,
-          right: 0,
           height: 'auto',
           maxHeight: '100%',
         },
@@ -140,7 +138,7 @@ const DrawerPaper = styled(Paper, {
         props: ({ ownerState }) =>
           ownerState.anchor === 'left' && ownerState.variant !== 'temporary',
         style: {
-          borderRight: `1px solid ${(theme.vars || theme).palette.divider}`,
+          borderInlineEnd: `1px solid ${(theme.vars || theme).palette.divider}`,
         },
       },
       {
@@ -154,7 +152,7 @@ const DrawerPaper = styled(Paper, {
         props: ({ ownerState }) =>
           ownerState.anchor === 'right' && ownerState.variant !== 'temporary',
         style: {
-          borderLeft: `1px solid ${(theme.vars || theme).palette.divider}`,
+          borderInlineStart: `1px solid ${(theme.vars || theme).palette.divider}`,
         },
       },
       {

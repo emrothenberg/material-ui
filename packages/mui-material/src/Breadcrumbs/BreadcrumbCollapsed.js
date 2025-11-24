@@ -11,8 +11,7 @@ const BreadcrumbCollapsedButton = styled(ButtonBase, {
 })(
   memoTheme(({ theme }) => ({
     display: 'flex',
-    marginLeft: `calc(${theme.spacing(1)} * 0.5)`,
-    marginRight: `calc(${theme.spacing(1)} * 0.5)`,
+    marginInline: `calc(${theme.spacing(1)} * 0.5)`,
     ...(theme.palette.mode === 'light'
       ? { backgroundColor: theme.palette.grey[100], color: theme.palette.grey[700] }
       : { backgroundColor: theme.palette.grey[700], color: theme.palette.grey[100] }),

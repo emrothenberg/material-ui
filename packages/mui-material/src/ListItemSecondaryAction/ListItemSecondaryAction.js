@@ -28,14 +28,14 @@ const ListItemSecondaryActionRoot = styled('div', {
   },
 })({
   position: 'absolute',
-  right: 16,
+  insetInlineEnd: 16,
   top: '50%',
   transform: 'translateY(-50%)',
   variants: [
     {
       props: ({ ownerState }) => ownerState.disableGutters,
       style: {
-        right: 0,
+        insetInlineEnd: 0,
       },
     },
   ],

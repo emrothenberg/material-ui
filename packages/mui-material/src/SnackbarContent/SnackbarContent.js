@@ -63,9 +63,9 @@ const SnackbarContentAction = styled('div', {
 })({
   display: 'flex',
   alignItems: 'center',
-  marginLeft: 'auto',
-  paddingLeft: 16,
-  marginRight: -8,
+  marginInlineStart: 'auto',
+  paddingInlineStart: 16,
+  paddingInlineEnd: -8,
 });
 
 const SnackbarContent = React.forwardRef(function SnackbarContent(inProps, ref) {

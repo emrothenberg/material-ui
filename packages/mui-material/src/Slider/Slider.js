@@ -116,7 +116,7 @@ export const SliderRoot = styled('span', {
       {
         props: { orientation: 'vertical', marked: true },
         style: {
-          marginRight: 44,
+          marginInlineEnd: 44,
         },
       },
     ],
@@ -147,7 +147,7 @@ export const SliderRail = styled('span', {
       style: {
         height: '100%',
         width: 'inherit',
-        left: '50%',
+        insetInlineStart: '50%',
         transform: 'translateX(-50%)',
       },
     },
@@ -193,7 +193,7 @@ export const SliderTrack = styled('span', {
           props: { orientation: 'vertical' },
           style: {
             width: 'inherit',
-            left: '50%',
+            insetInlineStart: '50%',
             transform: 'translateX(-50%)',
           },
         },
@@ -272,7 +272,7 @@ export const SliderThumb = styled('span', {
       width: 42,
       height: 42,
       top: '50%',
-      left: '50%',
+      insetInlineStart: '50%',
       transform: 'translate(-50%, -50%)',
     },
     [`&.${sliderClasses.disabled}`]: {
@@ -301,7 +301,7 @@ export const SliderThumb = styled('span', {
       {
         props: { orientation: 'vertical' },
         style: {
-          left: '50%',
+          insetInlineStart: '50%',
           transform: 'translate(-50%, 50%)',
         },
       },
@@ -360,7 +360,7 @@ const SliderValueLabel = styled(BaseSliderValueLabel, {
             transform: 'translate(-50%, 50%) rotate(45deg)',
             backgroundColor: 'inherit',
             bottom: 0,
-            left: '50%',
+            insetInlineStart: '50%',
           },
           [`&.${sliderClasses.valueLabelOpen}`]: {
             transform: 'translateY(-100%) scale(1)',
@@ -371,9 +371,9 @@ const SliderValueLabel = styled(BaseSliderValueLabel, {
         props: { orientation: 'vertical' },
         style: {
           transform: 'translateY(-50%) scale(0)',
-          right: '30px',
+          insetInlineEnd: '30px',
           top: '50%',
-          transformOrigin: 'right center',
+          transformOrigin: `${theme.direction === 'rtl' ? 'left' : 'right'} center`,
           '&::before': {
             position: 'absolute',
             content: '""',
@@ -381,7 +381,7 @@ const SliderValueLabel = styled(BaseSliderValueLabel, {
             height: 8,
             transform: 'translate(-50%, -50%) rotate(45deg)',
             backgroundColor: 'inherit',
-            right: -8,
+            insetInlineEnd: -8,
             top: '50%',
           },
           [`&.${sliderClasses.valueLabelOpen}`]: {
@@ -399,7 +399,7 @@ const SliderValueLabel = styled(BaseSliderValueLabel, {
       {
         props: { orientation: 'vertical', size: 'small' },
         style: {
-          right: '20px',
+          insetInlineEnd: '20px',
         },
       },
     ],
@@ -458,7 +458,7 @@ export const SliderMark = styled('span', {
       {
         props: { orientation: 'vertical' },
         style: {
-          left: '50%',
+          insetInlineStart: '50%',
           transform: 'translate(-50%, 1px)',
         },
       },
@@ -497,10 +497,10 @@ export const SliderMarkLabel = styled('span', {
       {
         props: { orientation: 'vertical' },
         style: {
-          left: 36,
+          insetInlineStart: 36,
           transform: 'translateY(50%)',
           '@media (pointer: coarse)': {
-            left: 44,
+            insetInlineStart: 44,
           },
         },
       },

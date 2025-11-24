@@ -228,9 +228,9 @@ export function generateColumnGap({ theme, ownerState }) {
         const negativeValue = `calc(-1 * ${themeSpacing})`;
         return {
           width: `calc(100% + ${themeSpacing})`,
-          marginLeft: negativeValue,
+          marginInlineStart: negativeValue,
           [`& > .${gridLegacyClasses.item}`]: {
-            paddingLeft: themeSpacing,
+            paddingInlineStart: themeSpacing,
           },
         };
       }
@@ -241,9 +241,9 @@ export function generateColumnGap({ theme, ownerState }) {
 
       return {
         width: '100%',
-        marginLeft: 0,
+        marginInlineStart: 0,
         [`& > .${gridLegacyClasses.item}`]: {
-          paddingLeft: 0,
+          paddingInlineStart: 0,
         },
       };
     });

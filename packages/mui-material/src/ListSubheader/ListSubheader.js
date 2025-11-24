@@ -68,14 +68,13 @@ const ListSubheaderRoot = styled('li', {
       {
         props: ({ ownerState }) => !ownerState.disableGutters,
         style: {
-          paddingLeft: 16,
-          paddingRight: 16,
+          paddingInline: 16,
         },
       },
       {
         props: ({ ownerState }) => ownerState.inset,
         style: {
-          paddingLeft: 72,
+          paddingInlineStart: 72,
         },
       },
       {

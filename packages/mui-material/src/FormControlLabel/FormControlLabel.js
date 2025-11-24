@@ -53,8 +53,8 @@ export const FormControlLabelRoot = styled('label', {
     // For correct alignment with the text.
     verticalAlign: 'middle',
     WebkitTapHighlightColor: 'transparent',
-    marginLeft: -11,
-    marginRight: 16, // used for row presentation of radio/checkbox
+    marginInlineStart: -11,
+    marginInlineEnd: 16, // used for row presentation of radio/checkbox
     [`&.${formControlLabelClasses.disabled}`]: {
       cursor: 'default',
     },
@@ -68,7 +68,7 @@ export const FormControlLabelRoot = styled('label', {
         props: { labelPlacement: 'start' },
         style: {
           flexDirection: 'row-reverse',
-          marginRight: -11,
+          marginInlineEnd: -11,
         },
       },
       {
@@ -87,7 +87,7 @@ export const FormControlLabelRoot = styled('label', {
         props: ({ labelPlacement }) =>
           labelPlacement === 'start' || labelPlacement === 'top' || labelPlacement === 'bottom',
         style: {
-          marginLeft: 16, // used for row presentation of radio/checkbox
+          marginInlineStart: 16, // used for row presentation of radio/checkbox
         },
       },
     ],

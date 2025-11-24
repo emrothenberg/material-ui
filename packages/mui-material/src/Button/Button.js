@@ -342,13 +342,13 @@ const ButtonStartIcon = styled('span', {
   },
 })(({ theme }) => ({
   display: 'inherit',
-  marginRight: 8,
-  marginLeft: -4,
+  marginInlineEnd: 8,
+  marginInlineStart: -4,
   variants: [
     {
       props: { size: 'small' },
       style: {
-        marginLeft: -2,
+        marginInlineStart: -2,
       },
     },
     {
@@ -363,7 +363,7 @@ const ButtonStartIcon = styled('span', {
     {
       props: { loadingPosition: 'start', loading: true, fullWidth: true },
       style: {
-        marginRight: -8,
+        marginInlineEnd: -8,
       },
     },
     ...commonIconStyles,
@@ -384,13 +384,13 @@ const ButtonEndIcon = styled('span', {
   },
 })(({ theme }) => ({
   display: 'inherit',
-  marginRight: -4,
-  marginLeft: 8,
+  marginInlineEnd: -4,
+  marginInlineStart: 8,
   variants: [
     {
       props: { size: 'small' },
       style: {
-        marginRight: -2,
+        marginInlineEnd: -2,
       },
     },
     {
@@ -405,7 +405,7 @@ const ButtonEndIcon = styled('span', {
     {
       props: { loadingPosition: 'end', loading: true, fullWidth: true },
       style: {
-        marginLeft: -8,
+        marginInlineStart: -8,
       },
     },
     ...commonIconStyles,
@@ -424,7 +424,7 @@ const ButtonLoadingIndicator = styled('span', {
     {
       props: { loadingPosition: 'start' },
       style: {
-        left: 14,
+        insetInlineStart: 14,
       },
     },
     {
@@ -433,7 +433,7 @@ const ButtonLoadingIndicator = styled('span', {
         size: 'small',
       },
       style: {
-        left: 10,
+        insetInlineStart: 10,
       },
     },
     {
@@ -442,7 +442,7 @@ const ButtonLoadingIndicator = styled('span', {
         loadingPosition: 'start',
       },
       style: {
-        left: 6,
+        insetInlineStart: 6,
       },
     },
     {
@@ -450,7 +450,7 @@ const ButtonLoadingIndicator = styled('span', {
         loadingPosition: 'center',
       },
       style: {
-        left: '50%',
+        insetInlineStart: '50%',
         transform: 'translate(-50%)',
         color: (theme.vars || theme).palette.action.disabled,
       },
@@ -458,7 +458,7 @@ const ButtonLoadingIndicator = styled('span', {
     {
       props: { loadingPosition: 'end' },
       style: {
-        right: 14,
+        insetInlineEnd: 14,
       },
     },
     {
@@ -467,7 +467,7 @@ const ButtonLoadingIndicator = styled('span', {
         size: 'small',
       },
       style: {
-        right: 10,
+        insetInlineEnd: 10,
       },
     },
     {
@@ -476,21 +476,21 @@ const ButtonLoadingIndicator = styled('span', {
         loadingPosition: 'end',
       },
       style: {
-        right: 6,
+        insetInlineEnd: 6,
       },
     },
     {
       props: { loadingPosition: 'start', fullWidth: true },
       style: {
         position: 'relative',
-        left: -10,
+        insetInlineStart: -10,
       },
     },
     {
       props: { loadingPosition: 'end', fullWidth: true },
       style: {
         position: 'relative',
-        right: -10,
+        insetInlineEnd: -10,
       },
     },
   ],

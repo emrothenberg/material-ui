@@ -46,11 +46,11 @@ const FormHelperTextRoot = styled('p', {
   memoTheme(({ theme }) => ({
     color: (theme.vars || theme).palette.text.secondary,
     ...theme.typography.caption,
-    textAlign: 'left',
+    textAlign: 'start',
     marginTop: 3,
-    marginRight: 0,
+    marginInlineEnd: 0,
     marginBottom: 0,
-    marginLeft: 0,
+    marginInlineStart: 0,
     [`&.${formHelperTextClasses.disabled}`]: {
       color: (theme.vars || theme).palette.text.disabled,
     },
@@ -69,8 +69,7 @@ const FormHelperTextRoot = styled('p', {
       {
         props: ({ ownerState }) => ownerState.contained,
         style: {
-          marginLeft: 14,
-          marginRight: 14,
+          marginInline: 14,
         },
       },
     ],

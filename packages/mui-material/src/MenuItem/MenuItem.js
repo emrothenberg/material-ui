@@ -110,14 +110,14 @@ const MenuItemRoot = styled(ButtonBase, {
       marginBottom: theme.spacing(1),
     },
     [`& + .${dividerClasses.inset}`]: {
-      marginLeft: 52,
+      marginInlineStart: 52,
     },
     [`& .${listItemTextClasses.root}`]: {
       marginTop: 0,
       marginBottom: 0,
     },
     [`& .${listItemTextClasses.inset}`]: {
-      paddingLeft: 36,
+      paddingInlineStart: 36,
     },
     [`& .${listItemIconClasses.root}`]: {
       minWidth: 36,
@@ -126,8 +126,7 @@ const MenuItemRoot = styled(ButtonBase, {
       {
         props: ({ ownerState }) => !ownerState.disableGutters,
         style: {
-          paddingLeft: 16,
-          paddingRight: 16,
+          paddingInline: 16,
         },
       },
       {

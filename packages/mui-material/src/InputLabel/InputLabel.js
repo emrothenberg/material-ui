@@ -55,7 +55,7 @@ const InputLabelRoot = styled(FormLabel, {
 })(
   memoTheme(({ theme }) => ({
     display: 'block',
-    transformOrigin: 'top left',
+    transformOrigin: theme.direction === 'rtl' ? 'top right' : 'top left',
     whiteSpace: 'nowrap',
     overflow: 'hidden',
     textOverflow: 'ellipsis',
@@ -65,7 +65,7 @@ const InputLabelRoot = styled(FormLabel, {
         props: ({ ownerState }) => ownerState.formControl,
         style: {
           position: 'absolute',
-          left: 0,
+          insetInlineStart: 0,
           top: 0,
           // slight alteration to spec spacing to match visual spec result
           transform: 'translate(0, 20px) scale(1)',
@@ -84,7 +84,7 @@ const InputLabelRoot = styled(FormLabel, {
         props: ({ ownerState }) => ownerState.shrink,
         style: {
           transform: 'translate(0, -1.5px) scale(0.75)',
-          transformOrigin: 'top left',
+          transformOrigin: theme.direction === 'rtl' ? 'top right' : 'top left',
           maxWidth: '133%',
         },
       },

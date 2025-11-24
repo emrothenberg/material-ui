@@ -38,8 +38,7 @@ const StepRoot = styled('div', {
     {
       props: { orientation: 'horizontal' },
       style: {
-        paddingLeft: 8,
-        paddingRight: 8,
+        paddingInline: 8,
       },
     },
     {

@@ -92,8 +92,8 @@ const SpeedDialRoot = styled('div', {
           flexDirection: 'row-reverse',
           [`& .${speedDialClasses.actions}`]: {
             flexDirection: 'row-reverse',
-            marginRight: -dialRadius,
-            paddingRight: spacingActions + dialRadius,
+            marginInlineEnd: -dialRadius,
+            paddingInlineEnd: spacingActions + dialRadius,
           },
         },
       },
@@ -105,8 +105,8 @@ const SpeedDialRoot = styled('div', {
           flexDirection: 'row',
           [`& .${speedDialClasses.actions}`]: {
             flexDirection: 'row',
-            marginLeft: -dialRadius,
-            paddingLeft: spacingActions + dialRadius,
+            marginInlineStart: -dialRadius,
+            paddingInlineStart: spacingActions + dialRadius,
           },
         },
       },

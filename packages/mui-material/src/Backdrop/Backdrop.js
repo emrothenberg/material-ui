@@ -32,10 +32,10 @@ const BackdropRoot = styled('div', {
   display: 'flex',
   alignItems: 'center',
   justifyContent: 'center',
-  right: 0,
+  insetInlineEnd: 0,
   bottom: 0,
   top: 0,
-  left: 0,
+  insetInlineStart: 0,
   backgroundColor: 'rgba(0, 0, 0, 0.5)',
   WebkitTapHighlightColor: 'transparent',
   variants: [

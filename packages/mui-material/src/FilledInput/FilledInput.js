@@ -91,11 +91,11 @@ const FilledInputRoot = styled(InputBaseRoot, {
           props: ({ ownerState }) => !ownerState.disableUnderline,
           style: {
             '&::after': {
-              left: 0,
+              insetInlineStart: 0,
               bottom: 0,
               content: '""',
               position: 'absolute',
-              right: 0,
+              insetInlineEnd: 0,
               transform: 'scaleX(0)',
               transition: theme.transitions.create('transform', {
                 duration: theme.transitions.duration.shorter,
@@ -122,11 +122,11 @@ const FilledInputRoot = styled(InputBaseRoot, {
                     )
                   : bottomLineColor
               }`,
-              left: 0,
+              insetInlineStart: 0,
               bottom: 0,
               content: '"\\00a0"',
               position: 'absolute',
-              right: 0,
+              insetInlineEnd: 0,
               transition: theme.transitions.create('border-bottom-color', {
                 duration: theme.transitions.duration.shorter,
               }),
@@ -156,13 +156,13 @@ const FilledInputRoot = styled(InputBaseRoot, {
         {
           props: ({ ownerState }) => ownerState.startAdornment,
           style: {
-            paddingLeft: 12,
+            paddingInlineStart: 12,
           },
         },
         {
           props: ({ ownerState }) => ownerState.endAdornment,
           style: {
-            paddingRight: 12,
+            paddingInlineEnd: 12,
           },
         },
         {
@@ -205,9 +205,8 @@ const FilledInputInput = styled(InputBaseInput, {
 })(
   memoTheme(({ theme }) => ({
     paddingTop: 25,
-    paddingRight: 12,
+    paddingInline: 12,
     paddingBottom: 8,
-    paddingLeft: 12,
     ...(!theme.vars && {
       '&:-webkit-autofill': {
         WebkitBoxShadow: theme.palette.mode === 'light' ? null : '0 0 0 100px #266798 inset',
@@ -250,13 +249,13 @@ const FilledInputInput = styled(InputBaseInput, {
       {
         props: ({ ownerState }) => ownerState.startAdornment,
         style: {
-          paddingLeft: 0,
+          paddingInlineStart: 0,
         },
       },
       {
         props: ({ ownerState }) => ownerState.endAdornment,
         style: {
-          paddingRight: 0,
+          paddingInlineEnd: 0,
         },
       },
       {
@@ -271,8 +270,8 @@ const FilledInputInput = styled(InputBaseInput, {
         style: {
           paddingTop: 0,
           paddingBottom: 0,
-          paddingLeft: 0,
-          paddingRight: 0,
+          paddingInlineStart: 0,
+          paddingInlineEnd: 0,
         },
       },
     ],

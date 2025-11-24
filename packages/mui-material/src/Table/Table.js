@@ -37,7 +37,7 @@ const TableRoot = styled('table', {
       ...theme.typography.body2,
       padding: theme.spacing(2),
       color: (theme.vars || theme).palette.text.secondary,
-      textAlign: 'left',
+      textAlign: 'start',
       captionSide: 'bottom',
     },
     variants: [

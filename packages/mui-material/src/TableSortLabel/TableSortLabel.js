@@ -68,8 +68,7 @@ const TableSortLabelIcon = styled('span', {
 })(
   memoTheme(({ theme }) => ({
     fontSize: 18,
-    marginRight: 4,
-    marginLeft: 4,
+    marginInline: 4,
     opacity: 0,
     transition: theme.transitions.create(['opacity', 'transform'], {
       duration: theme.transitions.duration.shorter,

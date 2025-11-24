@@ -35,11 +35,9 @@ const ToolbarRoot = styled('div', {
       {
         props: ({ ownerState }) => !ownerState.disableGutters,
         style: {
-          paddingLeft: theme.spacing(2),
-          paddingRight: theme.spacing(2),
+          paddingInline: theme.spacing(2),
           [theme.breakpoints.up('sm')]: {
-            paddingLeft: theme.spacing(3),
-            paddingRight: theme.spacing(3),
+            paddingInline: theme.spacing(3),
           },
         },
       },

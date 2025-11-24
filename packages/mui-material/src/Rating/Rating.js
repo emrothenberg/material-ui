@@ -79,7 +79,7 @@ const RatingRoot = styled('span', {
     fontSize: theme.typography.pxToRem(24),
     color: '#faaf00',
     cursor: 'pointer',
-    textAlign: 'left',
+    textAlign: 'start',
     width: 'min-content',
     WebkitTapHighlightColor: 'transparent',
     [`&.${ratingClasses.disabled}`]: {

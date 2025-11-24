@@ -48,7 +48,7 @@ const StepConnectorRoot = styled('div', {
     {
       props: { orientation: 'vertical' },
       style: {
-        marginLeft: 12, // half icon
+        marginInlineStart: 12, // half icon
       },
     },
     {
@@ -56,8 +56,8 @@ const StepConnectorRoot = styled('div', {
       style: {
         position: 'absolute',
         top: 8 + 4,
-        left: 'calc(-50% + 20px)',
-        right: 'calc(50% + 20px)',
+        insetInlineStart: 'calc(-50% + 20px)',
+        insetInlineEnd: 'calc(50% + 20px)',
       },
     },
   ],
@@ -89,8 +89,8 @@ const StepConnectorLine = styled('span', {
         {
           props: { orientation: 'vertical' },
           style: {
-            borderLeftStyle: 'solid',
-            borderLeftWidth: 1,
+            borderInlineStartStyle: 'solid',
+            borderInlineStartWidth: 1,
             minHeight: 24,
           },
         },

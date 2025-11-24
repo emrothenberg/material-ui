@@ -71,11 +71,11 @@ const InputRoot = styled(InputBaseRoot, {
           props: ({ ownerState }) => !ownerState.disableUnderline,
           style: {
             '&::after': {
-              left: 0,
+              insetInlineStart: 0,
               bottom: 0,
               content: '""',
               position: 'absolute',
-              right: 0,
+              insetInlineEnd: 0,
               transform: 'scaleX(0)',
               transition: theme.transitions.create('transform', {
                 duration: theme.transitions.duration.shorter,
@@ -95,11 +95,11 @@ const InputRoot = styled(InputBaseRoot, {
             },
             '&::before': {
               borderBottom: `1px solid ${bottomLineColor}`,
-              left: 0,
+              insetInlineStart: 0,
               bottom: 0,
               content: '"\\00a0"',
               position: 'absolute',
-              right: 0,
+              insetInlineEnd: 0,
               transition: theme.transitions.create('border-bottom-color', {
                 duration: theme.transitions.duration.shorter,
               }),

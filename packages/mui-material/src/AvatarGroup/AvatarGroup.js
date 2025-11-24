@@ -41,9 +41,9 @@ const AvatarGroupRoot = styled('div', {
     [`& .${avatarClasses.root}`]: {
       border: `2px solid ${(theme.vars || theme).palette.background.default}`,
       boxSizing: 'content-box',
-      marginLeft: 'var(--AvatarGroup-spacing, -8px)',
+      marginInlineStart: 'var(--AvatarGroup-spacing, -8px)',
       '&:last-child': {
-        marginLeft: 0,
+        marginInlineStart: 0,
       },
     },
   })),

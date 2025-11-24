@@ -88,13 +88,13 @@ const OutlinedInputRoot = styled(InputBaseRoot, {
         {
           props: ({ ownerState }) => ownerState.startAdornment,
           style: {
-            paddingLeft: 14,
+            paddingInlineStart: 14,
           },
         },
         {
           props: ({ ownerState }) => ownerState.endAdornment,
           style: {
-            paddingRight: 14,
+            paddingInlineEnd: 14,
           },
         },
         {
@@ -174,13 +174,13 @@ const OutlinedInputInput = styled(InputBaseInput, {
       {
         props: ({ ownerState }) => ownerState.startAdornment,
         style: {
-          paddingLeft: 0,
+          paddingInlineStart: 0,
         },
       },
       {
         props: ({ ownerState }) => ownerState.endAdornment,
         style: {
-          paddingRight: 0,
+          paddingInlineEnd: 0,
         },
       },
     ],

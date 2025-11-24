@@ -30,10 +30,10 @@ const StepContentRoot = styled('div', {
   },
 })(
   memoTheme(({ theme }) => ({
-    marginLeft: 12, // half icon
-    paddingLeft: 8 + 12, // margin + half icon
-    paddingRight: 8,
-    borderLeft: theme.vars
+    marginInlineStart: 12, // half icon
+    paddingInlineStart: 8 + 12, // margin + half icon
+    paddingInlineEnd: 8,
+    borderInlineStart: theme.vars
       ? `1px solid ${theme.vars.palette.StepContent.border}`
       : `1px solid ${
           theme.palette.mode === 'light' ? theme.palette.grey[400] : theme.palette.grey[600]
@@ -42,7 +42,7 @@ const StepContentRoot = styled('div', {
       {
         props: { last: true },
         style: {
-          borderLeft: 'none',
+          borderInlineStart: 'none',
         },
       },
     ],

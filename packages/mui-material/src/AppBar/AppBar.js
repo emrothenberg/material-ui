@@ -51,8 +51,8 @@ const AppBarRoot = styled(Paper, {
           position: 'fixed',
           zIndex: (theme.vars || theme).zIndex.appBar,
           top: 0,
-          left: 'auto',
-          right: 0,
+          insetInlineStart: 'auto',
+          insetInlineEnd: 0,
           '@media print': {
             // Prevent the app bar to be visible on each printed page.
             position: 'absolute',
@@ -65,8 +65,8 @@ const AppBarRoot = styled(Paper, {
           position: 'absolute',
           zIndex: (theme.vars || theme).zIndex.appBar,
           top: 0,
-          left: 'auto',
-          right: 0,
+          insetInlineStart: 'auto',
+          insetInlineEnd: 0,
         },
       },
       {
@@ -75,8 +75,8 @@ const AppBarRoot = styled(Paper, {
           position: 'sticky',
           zIndex: (theme.vars || theme).zIndex.appBar,
           top: 0,
-          left: 'auto',
-          right: 0,
+          insetInlineStart: 'auto',
+          insetInlineEnd: 0,
         },
       },
       {

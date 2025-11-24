@@ -132,6 +132,8 @@ const MenuList = React.forwardRef(function MenuList(props, ref) {
         const noExplicitWidth = !listRef.current.style.width;
         if (containerElement.clientHeight < listRef.current.clientHeight && noExplicitWidth) {
           const scrollbarSize = `${getScrollbarSize(ownerWindow(containerElement))}px`;
+
+          // Could be changed to paddingInlineEnd for easier readability and less variables but leaving as-is in order not to break anything.
           listRef.current.style[direction === 'rtl' ? 'paddingLeft' : 'paddingRight'] =
             scrollbarSize;
           listRef.current.style.width = `calc(100% + ${scrollbarSize})`;

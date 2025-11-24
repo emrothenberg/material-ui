@@ -43,17 +43,17 @@ const TablePaginationToolbar = styled(Toolbar, {
 })(
   memoTheme(({ theme }) => ({
     minHeight: 52,
-    paddingRight: 2,
+    paddingInlineEnd: 2,
     [`${theme.breakpoints.up('xs')} and (orientation: landscape)`]: {
       minHeight: 52,
     },
     [theme.breakpoints.up('sm')]: {
       minHeight: 52,
-      paddingRight: 2,
+      paddingInlineEnd: 2,
     },
     [`& .${tablePaginationClasses.actions}`]: {
       flexShrink: 0,
-      marginLeft: 20,
+      marginInlineStart: 20,
     },
   })),
 );
@@ -88,13 +88,13 @@ const TablePaginationSelect = styled(Select, {
   color: 'inherit',
   fontSize: 'inherit',
   flexShrink: 0,
-  marginRight: 32,
-  marginLeft: 8,
+  marginInlineEnd: 32,
+  marginInlineStart: 8,
   [`& .${tablePaginationClasses.select}`]: {
-    paddingLeft: 8,
-    paddingRight: 24,
-    textAlign: 'right',
-    textAlignLast: 'right', // Align <select> on Chrome.
+    paddingInlineStart: 8,
+    paddingInlineEnd: 24,
+    textAlign: 'end',
+    textAlignLast: 'end', // Align <select> on Chrome.
   },
 });
 

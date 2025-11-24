@@ -112,7 +112,7 @@ const TabRoot = styled(ButtonBase, {
           ownerState.icon && ownerState.label && iconPosition === 'start',
         style: {
           [`& > .${tabClasses.icon}`]: {
-            marginRight: theme.spacing(1),
+            marginInlineEnd: theme.spacing(1),
           },
         },
       },
@@ -121,7 +121,7 @@ const TabRoot = styled(ButtonBase, {
           ownerState.icon && ownerState.label && iconPosition === 'end',
         style: {
           [`& > .${tabClasses.icon}`]: {
-            marginLeft: theme.spacing(1),
+            marginInlineStart: theme.spacing(1),
           },
         },
       },

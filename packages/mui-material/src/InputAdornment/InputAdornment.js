@@ -67,7 +67,7 @@ const InputAdornmentRoot = styled('div', {
           position: 'start',
         },
         style: {
-          marginRight: 8,
+          marginInlineEnd: 8,
         },
       },
       {
@@ -75,7 +75,7 @@ const InputAdornmentRoot = styled('div', {
           position: 'end',
         },
         style: {
-          marginLeft: 8,
+          marginInlineStart: 8,
         },
       },
       {

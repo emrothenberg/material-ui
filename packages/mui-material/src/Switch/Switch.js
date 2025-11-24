@@ -67,11 +67,11 @@ const SwitchRoot = styled('span', {
   variants: [
     {
       props: { edge: 'start' },
-      style: { marginLeft: -8 },
+      style: { marginInlineStart: -8 },
     },
     {
       props: { edge: 'end' },
-      style: { marginRight: -8 },
+      style: { marginInlineEnd: -8 },
     },
     {
       props: { size: 'small' },
@@ -110,7 +110,7 @@ const SwitchSwitchBase = styled(SwitchBase, {
   memoTheme(({ theme }) => ({
     position: 'absolute',
     top: 0,
-    left: 0,
+    insetInlineStart: 0,
     zIndex: 1, // Render above the focus ripple.
     color: theme.vars
       ? theme.vars.palette.Switch.defaultColor
@@ -135,7 +135,7 @@ const SwitchSwitchBase = styled(SwitchBase, {
         : `${theme.palette.mode === 'light' ? 0.12 : 0.2}`,
     },
     [`& .${switchClasses.input}`]: {
-      left: '-100%',
+      insetInlineStart: '-100%',
       width: '300%',
     },
   })),

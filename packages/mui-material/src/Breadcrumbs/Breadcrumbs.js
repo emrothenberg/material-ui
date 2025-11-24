@@ -51,8 +51,7 @@ const BreadcrumbsSeparator = styled('li', {
 })({
   display: 'flex',
   userSelect: 'none',
-  marginLeft: 8,
-  marginRight: 8,
+  marginInline: 8,
 });
 
 function insertSeparators(items, className, separator, ownerState) {

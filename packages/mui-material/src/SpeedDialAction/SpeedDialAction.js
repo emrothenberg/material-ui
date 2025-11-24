@@ -106,8 +106,8 @@ const SpeedDialActionStaticTooltip = styled('span', {
         style: {
           [`& .${speedDialActionClasses.staticTooltipLabel}`]: {
             transformOrigin: '100% 50%',
-            right: '100%',
-            marginRight: 8,
+            insetInlineEnd: '100%',
+            marginInlineEnd: 8,
           },
         },
       },
@@ -118,8 +118,8 @@ const SpeedDialActionStaticTooltip = styled('span', {
         style: {
           [`& .${speedDialActionClasses.staticTooltipLabel}`]: {
             transformOrigin: '0% 50%',
-            left: '100%',
-            marginLeft: 8,
+            insetInlineStart: '100%',
+            marginInlineStart: 8,
           },
         },
       },

@@ -58,7 +58,7 @@ const TableCellRoot = styled('td', {
         ? theme.lighten(theme.alpha(theme.palette.divider, 1), 0.88)
         : theme.darken(theme.alpha(theme.palette.divider, 1), 0.68)
     }`,
-    textAlign: 'left',
+    textAlign: 'start',
     padding: 16,
     variants: [
       {
@@ -97,7 +97,9 @@ const TableCellRoot = styled('td', {
           padding: '6px 16px',
           [`&.${tableCellClasses.paddingCheckbox}`]: {
             width: 24, // prevent the checkbox column from growing
-            padding: '0 12px 0 16px',
+            paddingBlock: 0,
+            paddingInlineStart: '16px',
+            paddingInlineEnd: '12px',
             '& > *': {
               padding: 0,
             },
@@ -110,7 +112,8 @@ const TableCellRoot = styled('td', {
         },
         style: {
           width: 48, // prevent the checkbox column from growing
-          padding: '0 0 0 4px',
+          padding: 0,
+          paddingInlineStart: '4px',
         },
       },
       {
@@ -126,7 +129,7 @@ const TableCellRoot = styled('td', {
           align: 'left',
         },
         style: {
-          textAlign: 'left',
+          textAlign: 'start',
         },
       },
       {
@@ -142,7 +145,7 @@ const TableCellRoot = styled('td', {
           align: 'right',
         },
         style: {
-          textAlign: 'right',
+          textAlign: 'end',
           flexDirection: 'row-reverse',
         },
       },

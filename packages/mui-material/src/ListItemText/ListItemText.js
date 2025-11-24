@@ -59,7 +59,7 @@ const ListItemTextRoot = styled('div', {
     {
       props: ({ ownerState }) => ownerState.inset,
       style: {
-        paddingLeft: 56,
+        paddingInlineStart: 56,
       },
     },
   ],
